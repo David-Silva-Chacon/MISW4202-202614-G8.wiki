@@ -23,3 +23,15 @@
 | [ASR-10](../issues/10) |
 | [ASR-11](../issues/11) |
 | [ASR-12](../issues/12) |
+| [ASR-13](../issues/13) |
+| [ASR-14](../issues/14) |
+| [ASR-15](../issues/15) |
+| [ASR-16](../issues/16) |
+| [ASR-17](../issues/17) |
+| [ASR-18](../issues/18) |
+| [ASR-19](../issues/19) |
+| [ASR-20](../issues/20) |
+| [ASR-21](../issues/21) |
+| [ASR-22](../issues/22) |
+| [ASR-23](../issues/23) |
+| [ASR-24](../issues/24) |
