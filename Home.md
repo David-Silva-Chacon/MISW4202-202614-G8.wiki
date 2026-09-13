@@ -35,3 +35,15 @@
 | [ASR-22](../issues/22) |
 | [ASR-23](../issues/23) |
 | [ASR-24](../issues/24) |
+| [ASR-25](../issues/25) |
+| [ASR-26](../issues/26) |
+| [ASR-27](../issues/27) |
+| [ASR-28](../issues/28) |
+| [ASR-29](../issues/29) |
+| [ASR-30](../issues/30) |
+| [ASR-31](../issues/31) |
+| [ASR-32](../issues/32) |
+| [ASR-33](../issues/33) |
+| [ASR-34](../issues/34) |
+| [ASR-35](../issues/35) |
+| [ASR-36](../issues/36) |
